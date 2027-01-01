@@ -1,7 +1,7 @@
 export const AMANTRAN = {
   brand: "Amantran",
   hindi: "आमंत्रण",
-  shloka: "॥ श्री गणेशाय नमः ॥",
+  shloka: "॥ श्री गणेशाय नमः ॥ · ॥ श्री गजानन जय गजानन ॥",
   tagline: "Where sacred Indian tradition meets timeless digital craft",
   founder: "Mr. Piyush Patole",
   phone: "9146871415",
