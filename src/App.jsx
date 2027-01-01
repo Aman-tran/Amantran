@@ -17,34 +17,14 @@ const reveal = {
 };
 
 export default function App() {
-  const [activeTheme, setActiveTheme] = useState(AMANTRAN.themes[0].id);
   const [mode, setMode] = useState(() => localStorage.getItem("amantran_mode") || "dark");
 
   useEffect(() => {
     document.documentElement.setAttribute("data-mode", mode);
     localStorage.setItem("amantran_mode", mode);
     const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", mode === "light" ? "#fbf2e3" : "#1b0710");
+    if (meta) meta.setAttribute("content", mode === "light" ? "#fbf2e3" : "#18060e");
   }, [mode]);
-
-  const applyTheme = (t) => {
-    setActiveTheme(t.id);
-    const root = document.documentElement.style;
-    root.setProperty("--bg", t.bg);
-    root.setProperty("--surface", t.surface);
-    root.setProperty("--surface-2", t.surface2);
-    root.setProperty("--accent", t.accent);
-    if (mode === "dark") document.body.style.background = t.body;
-    else document.body.style.background = "";
-  };
-
-  useEffect(() => {
-    if (mode === "light") document.body.style.background = "";
-    else {
-      const t = AMANTRAN.themes.find((x) => x.id === activeTheme) || AMANTRAN.themes[0];
-      document.body.style.background = t.body;
-    }
-  }, [mode, activeTheme]);
 
   return (
     <MotionConfig reducedMotion="user">
@@ -52,7 +32,7 @@ export default function App() {
       <Navbar mode={mode} onToggleMode={() => setMode((m) => (m === "light" ? "dark" : "light"))} />
 
       <main id="top">
-        <Hero activeTheme={activeTheme} onThemeChange={applyTheme} />
+        <Hero />
         <Toran />
 
         {/* Ceremonies */}

@@ -10,7 +10,7 @@ const fadeUp = (delay = 0) => ({
   transition: { duration: 0.72, delay, ease: [0.22, 1, 0.36, 1] },
 });
 
-export default function Hero({ activeTheme, onThemeChange }) {
+export default function Hero() {
   return (
     <section className="hero">
       <div className="hero-bg">
@@ -59,27 +59,7 @@ export default function Hero({ activeTheme, onThemeChange }) {
               View Live Wedding Invite &darr;
             </motion.a>
           </motion.div>
-          <motion.div
-            className="swatch-row"
-            role="group"
-            aria-label="Preview heritage color palettes"
-            {...fadeUp(0.52)}
-          >
-            <span className="swatch-label">Palette</span>
-            {AMANTRAN.themes.map((t) => (
-              <motion.button
-                key={t.id}
-                type="button"
-                whileTap={{ scale: 0.94 }}
-                className={`swatch ${activeTheme === t.id ? "active" : ""}`}
-                onClick={() => onThemeChange(t)}
-              >
-                <i style={{ background: t.swatch }} />
-                {t.label}
-              </motion.button>
-            ))}
-          </motion.div>
-          <motion.div className="hero-stats" {...fadeUp(0.6)}>
+          <motion.div className="hero-stats" {...fadeUp(0.52)}>
             <div>
               <b>24–48h</b>Typical delivery
             </div>
