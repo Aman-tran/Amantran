@@ -23,6 +23,8 @@ export default function Hero() {
         <div className="hero-inner">
           <motion.p className="shloka" {...fadeUp(0.05)}>
             {AMANTRAN.shloka}
+            <br />
+            {AMANTRAN.shloka2}
           </motion.p>
           <motion.div {...fadeUp(0.14)}>
             <Lotus className="hero-lotus" />
