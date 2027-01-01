@@ -96,6 +96,13 @@ img { display: block; max-width: 100%; }
 .brand-stack { display: flex; flex-direction: column; line-height: 1.05; }
 .brand-name { font: 400 19px/1.1 Marcellus, Georgia, serif; color: var(--gold-soft); letter-spacing: 0.04em; }
 .brand-hi { font: 400 12px/1.1 "Tiro Devanagari Hindi", serif; color: var(--muted); opacity: 0.9; }
+.nav-actions { display: flex; align-items: center; gap: 10px; flex-shrink: 0; }
+.mode-btn {
+  width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center;
+  border: 1px solid rgba(255, 216, 148, 0.45); background: rgba(255, 216, 148, 0.08);
+  color: var(--gold-soft); cursor: pointer; flex-shrink: 0; transition: background 0.2s ease, border-color 0.2s ease;
+}
+.mode-btn:hover { background: rgba(255, 216, 148, 0.18); border-color: var(--gold-soft); }
 .cta-short { display: none; }
 .nav-links { display: none; align-items: center; gap: 24px; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
 .nav-links a { text-decoration: none; transition: color 0.2s; }
@@ -323,4 +330,145 @@ footer a:hover { color: var(--gold-soft); }
   .plan .btn { width: 100%; min-height: 52px; }
   footer { padding-bottom: calc(env(safe-area-inset-bottom) + 98px); }
   .fab-wa { left: 16px; right: 16px; justify-content: center; padding: 15px 20px; font-size: 15px; }
+}
+
+/* ============ BRIGHT MODE (Shahi Ivory & Sandstone Patrika) ============ */
+html[data-mode="light"] {
+  --cream: #3b0d22;
+  --muted: #6c4352;
+  --gold: #8c5a12;
+  --gold-soft: #7a103f;
+  --gold-foil: linear-gradient(135deg, #7a103f 0%, #b5731a 48%, #5e0b2e 100%);
+  background: #fbf2e3;
+  color: #3b0d22;
+}
+html[data-mode="light"] body {
+  background: radial-gradient(ellipse at 50% 0%, #fffaf1 0%, #f8ebd5 55%, #f1dec0 100%);
+}
+html[data-mode="light"] #dust { opacity: 0.22; }
+html[data-mode="light"] .nav {
+  background: rgba(251, 242, 227, 0.8);
+  border-color: rgba(140, 90, 18, 0.22);
+}
+html[data-mode="light"] .nav.nav-solid {
+  background: rgba(251, 242, 227, 0.94);
+  border-color: rgba(140, 90, 18, 0.3);
+}
+html[data-mode="light"] .brand-name,
+html[data-mode="light"] .nav-links a:hover { color: #7a103f; }
+html[data-mode="light"] .brand-mark {
+  background: linear-gradient(135deg, #8e1446, #5a0b2c);
+  color: #ffdfa0; border-color: #d4a34a;
+}
+html[data-mode="light"] .mode-btn {
+  border-color: rgba(122, 16, 63, 0.32);
+  background: rgba(122, 16, 63, 0.08);
+  color: #7a103f;
+}
+html[data-mode="light"] .btn-gold {
+  background: linear-gradient(135deg, #8e1446 0%, #630c30 100%);
+  color: #fff3da;
+  box-shadow: 0 10px 26px rgba(122, 16, 63, 0.26);
+}
+html[data-mode="light"] .btn-ghost {
+  background: rgba(255, 250, 240, 0.78);
+  color: #7a103f;
+  border-color: rgba(122, 16, 63, 0.4);
+}
+html[data-mode="light"] .btn-ghost:hover {
+  background: rgba(122, 16, 63, 0.1);
+}
+html[data-mode="light"] .hero-bg img { filter: brightness(0.92) saturate(1.06); }
+html[data-mode="light"] .hero::after {
+  background: linear-gradient(180deg, rgba(251, 242, 227, 0.84) 0%, rgba(251, 242, 227, 0.68) 44%, rgba(248, 235, 213, 0.98) 100%),
+    radial-gradient(ellipse at 50% 44%, rgba(255, 248, 235, 0.52) 0%, rgba(244, 226, 196, 0.86) 100%);
+}
+html[data-mode="light"] .shloka,
+html[data-mode="light"] .hindi-hero { color: #7a103f; text-shadow: none; }
+html[data-mode="light"] .hero-sub { color: #4b1f32; }
+html[data-mode="light"] .brand-hero { filter: drop-shadow(0 2px 10px rgba(140, 90, 18, 0.16)); }
+html[data-mode="light"] .swatch {
+  background: rgba(255, 250, 240, 0.88);
+  color: #4b1f32;
+  border-color: rgba(140, 90, 18, 0.34);
+}
+html[data-mode="light"] .swatch.active {
+  border-color: #7a103f;
+  color: #7a103f;
+  box-shadow: 0 0 12px rgba(122, 16, 63, 0.18);
+}
+html[data-mode="light"] .hero-stats { border-top-color: rgba(140, 90, 18, 0.28); }
+html[data-mode="light"] .showcase {
+  background: linear-gradient(180deg, transparent, rgba(226, 198, 154, 0.34) 50%, transparent);
+  border-block-color: rgba(140, 90, 18, 0.18);
+}
+html[data-mode="light"] .card,
+html[data-mode="light"] .feat,
+html[data-mode="light"] .plan,
+html[data-mode="light"] .faq-item {
+  background: linear-gradient(180deg, #fffaf1, #f7ebd6);
+  border-color: rgba(168, 116, 42, 0.36);
+  box-shadow: 0 12px 30px rgba(75, 18, 48, 0.08);
+}
+html[data-mode="light"] .card::before,
+html[data-mode="light"] .plan::before,
+html[data-mode="light"] .demo::before,
+html[data-mode="light"] .cta-box::before {
+  border-color: rgba(168, 116, 42, 0.18);
+}
+html[data-mode="light"] .card-ic {
+  background: rgba(140, 90, 18, 0.1);
+  border-color: rgba(140, 90, 18, 0.36);
+  color: #7a103f;
+}
+html[data-mode="light"] .demo,
+html[data-mode="light"] .builder,
+html[data-mode="light"] .cta-box {
+  background: linear-gradient(145deg, #fffaf1, #f3e2c3);
+  border-color: rgba(168, 116, 42, 0.48);
+  box-shadow: 0 20px 50px rgba(75, 18, 48, 0.12);
+}
+html[data-mode="light"] .demo-copy p,
+html[data-mode="light"] .demo-caption,
+html[data-mode="light"] .cta-box p,
+html[data-mode="light"] .plan ul { color: #522337; }
+html[data-mode="light"] .demo-tag {
+  background: rgba(122, 16, 63, 0.08);
+  border-color: rgba(122, 16, 63, 0.32);
+  color: #7a103f;
+}
+html[data-mode="light"] .demo-tab,
+html[data-mode="light"] .b-pill,
+html[data-mode="light"] .b-addon {
+  background: rgba(255, 250, 240, 0.9);
+  color: #4b1f32;
+  border-color: rgba(140, 90, 18, 0.32);
+}
+html[data-mode="light"] .demo-tab.active,
+html[data-mode="light"] .b-pill.active,
+html[data-mode="light"] .pop-badge { color: #fff4df; }
+html[data-mode="light"] .demo-tab-bg,
+html[data-mode="light"] .b-pill.active,
+html[data-mode="light"] .pop-badge {
+  background: linear-gradient(135deg, #8e1446, #5e0b2e);
+}
+html[data-mode="light"] .b-addon.active {
+  background: rgba(122, 16, 63, 0.12);
+  border-color: #7a103f;
+  color: #3b0d22;
+}
+html[data-mode="light"] .builder-summary {
+  background: linear-gradient(180deg, #fffdf8, #f4e4c7);
+  border-color: rgba(168, 116, 42, 0.45);
+}
+html[data-mode="light"] .plan.pop {
+  background: linear-gradient(180deg, #fffdf8, #f4dfbe);
+  border-color: #8e1446;
+  box-shadow: 0 22px 54px rgba(122, 16, 63, 0.16);
+}
+html[data-mode="light"] footer { border-top-color: rgba(140, 90, 18, 0.24); }
+html[data-mode="light"] .foot-hi { color: #7a103f; }
+html[data-mode="light"] .fab-wa {
+  background: linear-gradient(135deg, #8e1446, #5e0b2e);
+  color: #fff3da;
 }
