@@ -147,13 +147,17 @@
 
 ## 7. Packages & Pricing
 
-| Package | Devanagari | Price | Highlights |
+| Package | Devanagari | Price | Best For |
 | --- | --- | --- | --- |
-| **Shubh Patrika** | `शुभ पत्रिका` | `₹1,999` *(one-time)* | Traditional royal digital patrika, schedule, shloka, countdown, maps, `.ics` calendar, WhatsApp preview, 1 revision |
-| **Rajwada Royal** ⭐ | `राजवाड़ा रॉयल` | `₹4,999` *(one-time)* | Everything above + scroll-driven haveli film, 1 interactive game, *Pushpa Vrishti* petal shower, custom artwork & portraits, sitar music, 2 revisions |
-| **Maharaja Couture** | `महाराजा कूट्योर` | `Custom` | Everything above + both *Varmaala* & *Spot the Ring* games, animated *"Our Story"*, all Indian languages, custom gallery & concierge edits |
+| **Small Occasions** | `शुभ प्रसंग` | `₹1,999` *(one-time)* | Griha Pravesh, birthday, baby shower |
+| **Shubh Patrika** | `शुभ पत्रिका` | `₹2,499` *(one-time)* | Single-day wedding or engagement |
+| **Rajwada Royal** ⭐ | `राजवाड़ा रॉयल` | `₹7,999` *(one-time)* | Full wedding experience *(Most Loved)* — includes 1 game of choice, petal shower & sitar music |
+| **Maharaja Couture** | `महाराजा कूट्योर` | `From ₹14,999` *(one-time)* | Fully bespoke invite — includes both games, petal shower, music & all Indian languages |
 
-**Optional Add-ons:** Spot the Ring (`+₹799`) · Illustrated Varmaala (`+₹999`) · Pushpa Vrishti (`+₹599`) · All Indian Languages (`+₹499`) · Classical Sitar/Shehnai Music (`+₹399`) · 24-Hour Express Delivery (`+₹799`)
+> *12 months of hosting is included in every package. 24-hour express delivery is available on Small Occasions & Shubh Patrika only (bigger packages take 2–4 days).*
+
+**Optional Add-ons (Quote Builder never double-charges included items):**  
+Spot the Ring game (`+₹799`) · Varmaala game (`+₹999`) · Petal shower (`+₹599`) · Sitar / Shehnai music (`+₹399`) · All Indian languages (`+₹499`) · 24-hour express (`+₹799`, Small Occasions & Shubh Patrika only)
 
 ---
 

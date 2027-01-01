@@ -137,8 +137,8 @@ export default function App() {
               <h2>Packages for Every Family</h2>
               <Orn />
               <p>
-                One-time pricing with hosting included. Custom add-ons,
-                all Indian languages, and express delivery available anytime.
+                One-time pricing with 12 months of hosting included in every
+                package. All Indian languages and add-ons available anytime.
               </p>
             </motion.div>
             <div className="price-grid">

@@ -238,8 +238,11 @@ section { padding: 88px 0; }
   background: rgba(255, 216, 148, 0.05); color: #f3dfc4; border: 1px solid rgba(255, 216, 148, 0.22);
   font: 500 13.5px/1.3 "Plus Jakarta Sans", sans-serif; cursor: pointer;
 }
-.b-addon b { color: var(--gold-soft); font-weight: 600; white-space: nowrap; }
+.b-addon b { color: var(--gold-soft); font-weight: 600; white-space: nowrap; font-size: 12.5px; }
 .b-addon.active { background: rgba(255, 216, 148, 0.16); border-color: var(--gold-soft); color: var(--cream); }
+.b-addon.included { background: rgba(255, 216, 148, 0.1); border-style: dashed; }
+.b-addon.locked { cursor: default; opacity: 0.72; }
+.b-note { font-family: "Plus Jakarta Sans", sans-serif; font-size: 12.5px; color: var(--muted); font-weight: 400; margin-left: 6px; }
 .builder-summary {
   padding: 26px 22px; border-radius: 20px; text-align: center;
   background: linear-gradient(180deg, rgba(24, 6, 14, 0.88), rgba(14, 3, 9, 0.96));
@@ -253,8 +256,9 @@ section { padding: 88px 0; }
 .b-sum-meta span { color: var(--muted); }
 .b-sum-meta strong { color: var(--cream); font-weight: 500; text-align: right; }
 
-/* Pricing */
-.price-grid { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(265px, 1fr)); align-items: stretch; }
+/* Symmetrical 2x2 / 1x4 Pricing */
+.price-grid { display: grid; gap: 22px; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: stretch; }
+@media (max-width: 780px) { .price-grid { grid-template-columns: 1fr; } }
 .plan { position: relative; display: flex; flex-direction: column; padding: 34px 26px 28px; border-radius: 24px; background: linear-gradient(180deg, #2c0c1c, #18050e); border: 1px solid rgba(255, 216, 148, 0.28); box-shadow: inset 0 0 0 1px rgba(255, 216, 148, 0.07), 0 18px 42px rgba(0, 0, 0, 0.38); }
 .plan::before { content: ""; position: absolute; inset: 8px; border-radius: 17px; border: 1px solid rgba(255, 216, 148, 0.1); pointer-events: none; }
 .plan.pop { background: linear-gradient(180deg, #521232 0%, #260817 100%); border: 1.5px solid rgba(255, 216, 148, 0.82); box-shadow: inset 0 0 0 1px rgba(255, 216, 148, 0.18), 0 26px 64px rgba(0, 0, 0, 0.52); }
@@ -438,6 +442,7 @@ html[data-mode="light"] .b-addon.active {
   border-color: #7a103f;
   color: #3b0d22;
 }
+html[data-mode="light"] .b-addon.locked { opacity: 0.72; }
 html[data-mode="light"] .builder-summary {
   background: linear-gradient(180deg, #fffdf8, #f4e4c7);
   border-color: rgba(168, 116, 42, 0.45);
