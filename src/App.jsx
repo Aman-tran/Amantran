@@ -17,19 +17,46 @@ const reveal = {
 };
 
 export default function App() {
-  const [mode, setMode] = useState(() => localStorage.getItem("amantran_mode") || "dark");
+  const getInitialMode = () => {
+    const saved = localStorage.getItem("amantran_mode");
+    if (saved === "light" || saved === "dark") return saved;
+    return window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches
+      ? "light"
+      : "dark";
+  };
+
+  const [mode, setMode] = useState(getInitialMode);
 
   useEffect(() => {
     document.documentElement.setAttribute("data-mode", mode);
-    localStorage.setItem("amantran_mode", mode);
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.setAttribute("content", mode === "light" ? "#fbf2e3" : "#18060e");
   }, [mode]);
 
+  useEffect(() => {
+    if (!window.matchMedia) return;
+    const mq = window.matchMedia("(prefers-color-scheme: light)");
+    const onChange = (e) => {
+      if (!localStorage.getItem("amantran_mode")) {
+        setMode(e.matches ? "light" : "dark");
+      }
+    };
+    mq.addEventListener?.("change", onChange);
+    return () => mq.removeEventListener?.("change", onChange);
+  }, []);
+
+  const toggleMode = () => {
+    setMode((m) => {
+      const next = m === "light" ? "dark" : "light";
+      localStorage.setItem("amantran_mode", next);
+      return next;
+    });
+  };
+
   return (
     <MotionConfig reducedMotion="user">
       <AmbientDust />
-      <Navbar mode={mode} onToggleMode={() => setMode((m) => (m === "light" ? "dark" : "light"))} />
+      <Navbar mode={mode} onToggleMode={toggleMode} />
 
       <main id="top">
         <Hero />
