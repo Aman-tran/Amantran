@@ -1,10 +1,11 @@
 export const AMANTRAN = {
   brand: "Amantran",
-  hindi: "आमन्त्रण",
+  hindi: "आमंत्रण",
   shloka: "॥ श्री गणेशाय नमः ॥",
   tagline: "Where sacred Indian tradition meets timeless digital craft",
   founder: "Mr. Piyush Patole",
   phone: "9146871415",
+  email: "shahiinvites@gmail.com",
   countryCode: "91",
   liveDemoUrl: "https://aman-tran.github.io/BhupeshWedsDeepali/",
   whatsappIntro:
@@ -141,7 +142,7 @@ export const AMANTRAN = {
         "Everything in Rajwada Royal",
         "Both Varmaala & Spot the Ring games",
         "Animated \"Our Story\" love timeline",
-        "English + Hindi (Devanagari) bilingual support",
+        "All Indian languages supported",
         "Custom gallery, music & priority concierge edits",
       ],
     },
@@ -150,7 +151,7 @@ export const AMANTRAN = {
     { id: "ring", label: "Spot the Ring Date Reveal Game", price: 799 },
     { id: "varmaala", label: "Illustrated Varmaala Mini-Game", price: 999 },
     { id: "blessings", label: "Pushpa Vrishti Petal Shower", price: 599 },
-    { id: "bilingual", label: "Hindi + English Bilingual Patrika", price: 499 },
+    { id: "languages", label: "All Indian Languages Support", price: 499 },
     { id: "music", label: "Classical Sitar / Shehnai Music", price: 399 },
     { id: "rush", label: "24-Hour Express Delivery", price: 799 },
   ],
@@ -160,8 +161,8 @@ export const AMANTRAN = {
       a: "Unlike static PDFs or large videos, an Amantran invite is a live, interactive web experience: guests tap to unlock dates, play Varmaala, shower petals, open Google Maps for each venue, and save dates straight to their calendar — all from one lightweight WhatsApp link.",
     },
     {
-      q: "Can we include Hindi shlokas, Sanskrit verses & family lineage?",
-      a: "Yes! We specialize in authentic Indian cultural details — Devanagari shlokas like ॥ श्री गणेशाय नमः ॥, grandparents' & parents' names, and regional traditions tailored to your family.",
+      q: "Which Indian languages do you support?",
+      a: "We support all Indian languages — including Hindi, Marathi, Gujarati, Punjabi, Bengali, Tamil, Telugu, Kannada, Malayalam, Odia, Urdu, and English — complete with authentic shlokas, family lineage, and regional cultural motifs.",
     },
     {
       q: "How quickly can our invitation go live?",

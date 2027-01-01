@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { MotionConfig, motion } from "framer-motion";
-import { Check, MessageCircle, Phone } from "lucide-react";
+import { Check, Mail, MessageCircle, Phone } from "lucide-react";
 import { AMANTRAN, waUrl } from "./data/amantran";
 import AmbientDust from "./components/AmbientDust";
 import Navbar from "./components/Navbar";
@@ -114,7 +114,7 @@ export default function App() {
               <Orn />
               <p>
                 One-time pricing with hosting included. Custom add-ons,
-                bilingual Hindi text, and express delivery available anytime.
+                all Indian languages, and express delivery available anytime.
               </p>
             </motion.div>
             <div className="price-grid">
@@ -197,6 +197,15 @@ export default function App() {
                   <Phone size={17} strokeWidth={1.9} />
                   Call {AMANTRAN.phone}
                 </motion.a>
+                <motion.a
+                  whileHover={{ scale: 1.03 }}
+                  whileTap={{ scale: 0.96 }}
+                  className="btn btn-ghost"
+                  href={`mailto:${AMANTRAN.email}`}
+                >
+                  <Mail size={17} strokeWidth={1.9} />
+                  {AMANTRAN.email}
+                </motion.a>
               </div>
             </motion.div>
           </div>
@@ -210,6 +219,7 @@ export default function App() {
           <div>Founder, {AMANTRAN.brand}</div>
           <div className="foot-links">
             <a href={`tel:+${AMANTRAN.countryCode}${AMANTRAN.phone}`}>Call: {AMANTRAN.phone}</a>
+            <a href={`mailto:${AMANTRAN.email}`}>{AMANTRAN.email}</a>
             <a href={waUrl(AMANTRAN.whatsappIntro)} target="_blank" rel="noopener noreferrer">
               WhatsApp Enquiry
             </a>

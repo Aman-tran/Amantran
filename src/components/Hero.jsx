@@ -84,7 +84,7 @@ export default function Hero({ activeTheme, onThemeChange }) {
               <b>24–48h</b>Typical delivery
             </div>
             <div>
-              <b>Bilingual</b>English &amp; हिन्दी
+              <b>22+ Languages</b>All Indian languages
             </div>
             <div>
               <b>1 link</b>Unlimited guests
